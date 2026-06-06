@@ -1,0 +1,34 @@
+{
+    "name": "jarir-ahmed/universal-cors",
+    "description": "A secure-by-default, framework-agnostic CORS handler for PHP (plain PHP, Yii2, Laravel, Slim).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["cors", "security", "preflight", "api", "middleware", "http"],
+    "authors": [
+        {
+            "name": "Jarir Ahmed",
+            "email": "jarircse16@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "JarirAhmed\\UniversalCors\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JarirAhmed\\UniversalCors\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
